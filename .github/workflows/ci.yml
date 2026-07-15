@@ -9,11 +9,11 @@ permissions:
 
 jobs:
   swift-test:
-    runs-on: macos-14
+    runs-on: macos-15
     timeout-minutes: 15
     steps:
       - name: Check out source
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Run unit tests
         run: swift test --disable-sandbox
