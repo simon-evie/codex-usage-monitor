@@ -1,0 +1,36 @@
+.DS_Store
+.build/
+.build-cache/
+.build-release-cache/
+build/
+.cache/
+.swiftpm/
+.xcode-derived/
+.xcode-derived-signed/
+DerivedData/
+**/xcuserdata/
+*.xcuserstate
+
+# Local signing and developer-specific Xcode configuration.
+Config/Local.xcconfig
+*.provisionprofile
+*.mobileprovision
+*.cer
+*.p12
+*.pfx
+*.pem
+*.key
+*.p8
+
+# Local Codex credentials, profiles, and widget cache snapshots.
+**/auth.json
+**/accounts.json
+**/widget-snapshots.json
+
+# Local-only design references containing development account details.
+/design-current-baseline.png
+/design-implementation-pass-1.png
+/design-selected-reference.png
+
+# Empty temporary directories occasionally left by swift-test/Xcode saves.
+/(A Document Being Saved By swift-test*)/

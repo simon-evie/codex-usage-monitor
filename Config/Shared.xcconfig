@@ -1,0 +1,13 @@
+APP_BUNDLE_IDENTIFIER = local.projectos.codex-usage-monitor
+WIDGET_BUNDLE_IDENTIFIER = $(APP_BUNDLE_IDENTIFIER).widgets
+APP_GROUP_IDENTIFIER = group.local.projectos.codex-usage-monitor
+LOCAL_DEVELOPMENT_TEAM =
+REGISTER_APP_GROUPS = YES
+MACOSX_DEPLOYMENT_TARGET = 14.0
+MARKETING_VERSION = 0.2.0
+CURRENT_PROJECT_VERSION = 5
+
+// Optional machine-local overrides for signing and globally unique identifiers.
+#include? "Local.xcconfig"
+
+DEVELOPMENT_TEAM = $(LOCAL_DEVELOPMENT_TEAM)

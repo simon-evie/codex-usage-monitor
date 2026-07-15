@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  swift-test:
+    runs-on: macos-14
+    timeout-minutes: 15
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Run unit tests
+        run: swift test --disable-sandbox
+
+      - name: Build the macOS app and widget
+        run: >-
+          xcodebuild
+          -project CodexUsageMonitor.xcodeproj
+          -scheme CodexUsageMonitor
+          -configuration Debug
+          -destination 'generic/platform=macOS'
+          CODE_SIGNING_ALLOWED=NO
+          build

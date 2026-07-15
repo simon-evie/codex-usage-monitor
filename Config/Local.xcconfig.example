@@ -1,0 +1,7 @@
+// Copy this file to Local.xcconfig, then replace the values below.
+// Local.xcconfig is ignored by Git and may contain your Apple Developer Team ID.
+
+LOCAL_DEVELOPMENT_TEAM = YOUR_TEAM_ID
+APP_BUNDLE_IDENTIFIER = com.example.codex-usage-monitor
+WIDGET_BUNDLE_IDENTIFIER = $(APP_BUNDLE_IDENTIFIER).widgets
+APP_GROUP_IDENTIFIER = group.com.example.codex-usage-monitor
